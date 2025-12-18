@@ -1,0 +1,8 @@
+This is a placeholder for hero-video.mp4
+In production, you would add an actual video file here (e.g., MP4 format)
+The video should be optimized for web (compressed, appropriate resolution)
+Recommended specs:
+- Format: MP4 (H.264 codec)
+- Resolution: 1920x1080 or 3840x2160
+- Duration: 10-30 seconds
+- Looping content works best for hero backgrounds
