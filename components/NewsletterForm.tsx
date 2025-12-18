@@ -39,27 +39,27 @@ export default function NewsletterForm() {
 
   return (
     <div>
-      <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+      <form onSubmit={handleSubmit} className="flex gap-0 max-w-md">
         <input
           type="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="Enter your email"
           required
-          className="flex-1 px-4 py-3 bg-white/5 border border-white/20 rounded-full focus:outline-none focus:ring-2 focus:ring-white/50 transition-all"
+          className="flex-1 px-6 py-4 bg-white/5 border border-white/10 focus:outline-none focus:border-white/30 transition-all font-light text-sm"
           disabled={status === 'loading'}
         />
         <button
           type="submit"
           disabled={status === 'loading'}
-          className="px-8 py-3 bg-white text-black font-semibold rounded-full hover:bg-gray-200 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+          className="px-8 py-4 bg-white text-black text-sm font-medium hover:bg-gray-100 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {status === 'loading' ? 'Subscribing...' : 'Subscribe'}
         </button>
       </form>
       
       {message && (
-        <p className={`mt-4 text-sm ${status === 'success' ? 'text-green-400' : 'text-red-400'}`}>
+        <p className={`mt-4 text-sm font-light ${status === 'success' ? 'text-green-400' : 'text-red-400'}`}>
           {message}
         </p>
       )}
